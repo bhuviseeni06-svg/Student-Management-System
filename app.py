@@ -4,6 +4,7 @@ from flask_mysqldb import MySQL
 app = Flask(__name__)
 app.secret_key = 'student_management_secret'
 
+
 # MySQL Configuration
 app.config['MYSQL_HOST'] = '127.0.0.1'
 app.config['MYSQL_USER'] = 'root'
