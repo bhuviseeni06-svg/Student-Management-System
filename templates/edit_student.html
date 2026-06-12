@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Student</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <h1>Edit Student</h1>
+
+    <form method="POST">
+
+        <label for="name">Name:</label>
+        <input type="text"
+               id="name"
+               name="name"
+               value="{{ student[1] }}"
+               required>
+
+        <label for="age">Age:</label>
+        <input type="number"
+               id="age"
+               name="age"
+               value="{{ student[2] }}"
+               required>
+
+        <label for="department">Department:</label>
+        <input type="text"
+               id="department"
+               name="department"
+               value="{{ student[3] }}"
+               required>
+
+        <label for="email">Email:</label>
+        <input type="email"
+               id="email"
+               name="email"
+               value="{{ student[4] }}"
+               required>
+
+        <label for="phone">Phone:</label>
+        <input type="text"
+               id="phone"
+               name="phone"
+               value="{{ student[5] }}"
+               required>
+
+        <button type="submit">Update Student</button>
+
+    </form>
+
+    <br>
+
+    <div style="text-align: center;">
+        <a href="/">Back to Student List</a>
+    </div>
+
+</body>
+</html>
